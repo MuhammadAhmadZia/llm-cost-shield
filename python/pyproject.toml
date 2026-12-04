@@ -31,8 +31,13 @@ llm-cost-shield = "llm_cost_shield.cli:main"
 
 [project.urls]
 Homepage = "https://www.ahmadzia.com/tools/llm-cost-shield"
+Documentation = "https://www.ahmadzia.com/tools/llm-cost-shield"
 Source = "https://github.com/MuhammadAhmadZia/llm-cost-shield"
 Issues = "https://github.com/MuhammadAhmadZia/llm-cost-shield/issues"
+Changelog = "https://github.com/MuhammadAhmadZia/llm-cost-shield/blob/main/python/CHANGELOG.md"
+Author = "https://www.ahmadzia.com"
+Research = "https://www.ahmadzia.com/research"
+
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/llm_cost_shield"]

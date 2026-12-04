@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "llm-cost-shield: Stop surprise LLM bills with per-user budgets, caching and cheap-model routing"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/llm-cost-shield"
+url: "https://www.ahmadzia.com/tools/llm-cost-shield"
+keywords:
+  - llm cost
+  - llm token cost
+  - how to reduce llm cost
+  - llm budget per user
+  - openai api cost
+  - reduce openai api cost
