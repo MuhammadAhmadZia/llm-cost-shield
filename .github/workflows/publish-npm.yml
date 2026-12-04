@@ -1,0 +1,37 @@
+# Publishes the npm package.
+# First release: run with mode "stage" (uses the NPM_TOKEN secret, a stage-only token).
+#   The version stays private until you approve it on npmjs.com with 2FA.
+# Later releases: add this workflow as the package's Trusted Publisher on npmjs.com
+#   (user MuhammadAhmadZia, repository llm-cost-shield, workflow publish-npm.yml) and run with mode "publish".
+name: Publish npm
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [stage, publish]
+        default: stage
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: js
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@latest
+      - run: npm install
+      - run: npm test
+      - if: inputs.mode == 'stage'
+        run: npm stage publish --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - if: inputs.mode == 'publish'
+        run: npm publish --access public

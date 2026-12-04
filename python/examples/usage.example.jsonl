@@ -1,0 +1,400 @@
+{"model": "strong-model-name", "input_tokens": 502, "output_tokens": 72, "prompt": "Do you ship to Karachi?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 796, "output_tokens": 164, "prompt": "Write a product description for item 1", "user": "u30", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 644, "output_tokens": 257, "prompt": "Write a product description for item 2", "user": "u3", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 330, "output_tokens": 91, "prompt": "How long does delivery take?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3506, "output_tokens": 1981, "prompt": "Analyze last month's sales and plan a strategy 4", "user": "u19", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3381, "output_tokens": 1940, "prompt": "Analyze last month's sales and plan a strategy 5", "user": "u28", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 373, "output_tokens": 198, "prompt": "How long does delivery take?", "user": "u4", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8586, "output_tokens": 1170, "prompt": "Analyze last month's sales and plan a strategy 7", "user": "u4", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6050, "output_tokens": 999, "prompt": "Analyze last month's sales and plan a strategy 8", "user": "u18", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8070, "output_tokens": 1221, "prompt": "Analyze last month's sales and plan a strategy 9", "user": "u16", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 521, "output_tokens": 269, "prompt": "Write a product description for item 10", "user": "u19", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 454, "output_tokens": 353, "prompt": "Write a product description for item 11", "user": "u6", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 788, "output_tokens": 226, "prompt": "Write a product description for item 12", "user": "u17", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 659, "output_tokens": 223, "prompt": "Write a product description for item 13", "user": "u20", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 628, "output_tokens": 192, "prompt": "Write a product description for item 14", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 515, "output_tokens": 70, "prompt": "How long does delivery take?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 474, "output_tokens": 149, "prompt": "Is cash on delivery available?", "user": "u20", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3563, "output_tokens": 991, "prompt": "Analyze last month's sales and plan a strategy 17", "user": "u9", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3497, "output_tokens": 1434, "prompt": "Analyze last month's sales and plan a strategy 18", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6650, "output_tokens": 1382, "prompt": "Analyze last month's sales and plan a strategy 19", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3184, "output_tokens": 1745, "prompt": "Analyze last month's sales and plan a strategy 20", "user": "u12", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 552, "output_tokens": 75, "prompt": "What is your return policy?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 453, "output_tokens": 251, "prompt": "Write a product description for item 22", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 370, "output_tokens": 264, "prompt": "Write a product description for item 23", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6526, "output_tokens": 1926, "prompt": "Analyze last month's sales and plan a strategy 24", "user": "u9", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8592, "output_tokens": 1579, "prompt": "Analyze last month's sales and plan a strategy 25", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 377, "output_tokens": 119, "prompt": "Do you ship to Karachi?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 601, "output_tokens": 106, "prompt": "How long does delivery take?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 514, "output_tokens": 196, "prompt": "Do you ship to Karachi?", "user": "u12", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 328, "output_tokens": 326, "prompt": "Write a product description for item 29", "user": "u28", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 8539, "output_tokens": 910, "prompt": "Analyze last month's sales and plan a strategy 30", "user": "u15", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8575, "output_tokens": 1945, "prompt": "Analyze last month's sales and plan a strategy 31", "user": "u13", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 693, "output_tokens": 312, "prompt": "Write a product description for item 32", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 406, "output_tokens": 172, "prompt": "What is your return policy?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 352, "output_tokens": 60, "prompt": "What is your return policy?", "user": "u19", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 486, "output_tokens": 66, "prompt": "What is your return policy?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4216, "output_tokens": 1316, "prompt": "Analyze last month's sales and plan a strategy 36", "user": "u12", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 318, "output_tokens": 367, "prompt": "Write a product description for item 37", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 695, "output_tokens": 229, "prompt": "Write a product description for item 38", "user": "u3", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 679, "output_tokens": 127, "prompt": "Is cash on delivery available?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 223, "output_tokens": 202, "prompt": "Write a product description for item 40", "user": "u17", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3221, "output_tokens": 1881, "prompt": "Analyze last month's sales and plan a strategy 41", "user": "u10", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8703, "output_tokens": 1334, "prompt": "Analyze last month's sales and plan a strategy 42", "user": "u17", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 428, "output_tokens": 286, "prompt": "Write a product description for item 43", "user": "u18", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 428, "output_tokens": 306, "prompt": "Write a product description for item 44", "user": "u26", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4598, "output_tokens": 1290, "prompt": "Analyze last month's sales and plan a strategy 45", "user": "u27", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4637, "output_tokens": 1860, "prompt": "Analyze last month's sales and plan a strategy 46", "user": "u16", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 228, "output_tokens": 352, "prompt": "Write a product description for item 47", "user": "u9", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 819, "output_tokens": 394, "prompt": "Write a product description for item 48", "user": "u12", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 5863, "output_tokens": 1546, "prompt": "Analyze last month's sales and plan a strategy 49", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 540, "output_tokens": 110, "prompt": "Do you ship to Karachi?", "user": "u11", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 545, "output_tokens": 148, "prompt": "What is your return policy?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3982, "output_tokens": 1595, "prompt": "Analyze last month's sales and plan a strategy 52", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 382, "output_tokens": 261, "prompt": "Write a product description for item 53", "user": "u26", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 605, "output_tokens": 268, "prompt": "Write a product description for item 54", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 362, "output_tokens": 193, "prompt": "Write a product description for item 55", "user": "u5", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 635, "output_tokens": 97, "prompt": "How long does delivery take?", "user": "u20", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8384, "output_tokens": 1517, "prompt": "Analyze last month's sales and plan a strategy 57", "user": "u5", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 214, "output_tokens": 354, "prompt": "Write a product description for item 58", "user": "u24", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4140, "output_tokens": 1688, "prompt": "Analyze last month's sales and plan a strategy 59", "user": "u28", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 314, "output_tokens": 124, "prompt": "Do you ship to Karachi?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 691, "output_tokens": 143, "prompt": "Do you ship to Karachi?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3498, "output_tokens": 1524, "prompt": "Analyze last month's sales and plan a strategy 62", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 7233, "output_tokens": 1661, "prompt": "Analyze last month's sales and plan a strategy 63", "user": "u27", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 7356, "output_tokens": 1110, "prompt": "Analyze last month's sales and plan a strategy 64", "user": "u17", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4500, "output_tokens": 808, "prompt": "Analyze last month's sales and plan a strategy 65", "user": "u25", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 684, "output_tokens": 308, "prompt": "Write a product description for item 66", "user": "u24", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 466, "output_tokens": 192, "prompt": "What is your return policy?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3869, "output_tokens": 1947, "prompt": "Analyze last month's sales and plan a strategy 68", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 321, "output_tokens": 85, "prompt": "Is cash on delivery available?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 264, "output_tokens": 263, "prompt": "Write a product description for item 70", "user": "u11", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 7195, "output_tokens": 1208, "prompt": "Analyze last month's sales and plan a strategy 71", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 559, "output_tokens": 123, "prompt": "How long does delivery take?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5126, "output_tokens": 1945, "prompt": "Analyze last month's sales and plan a strategy 73", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4123, "output_tokens": 1653, "prompt": "Analyze last month's sales and plan a strategy 74", "user": "u4", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 887, "output_tokens": 211, "prompt": "Write a product description for item 75", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 362, "output_tokens": 99, "prompt": "Is cash on delivery available?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 459, "output_tokens": 376, "prompt": "Write a product description for item 77", "user": "u5", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 296, "output_tokens": 251, "prompt": "Write a product description for item 78", "user": "u29", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4832, "output_tokens": 1130, "prompt": "Analyze last month's sales and plan a strategy 79", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5778, "output_tokens": 1662, "prompt": "Analyze last month's sales and plan a strategy 80", "user": "u7", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 574, "output_tokens": 154, "prompt": "Write a product description for item 81", "user": "u11", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 218, "output_tokens": 248, "prompt": "Write a product description for item 82", "user": "u11", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 265, "output_tokens": 178, "prompt": "Write a product description for item 83", "user": "u30", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3858, "output_tokens": 972, "prompt": "Analyze last month's sales and plan a strategy 84", "user": "u9", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 438, "output_tokens": 93, "prompt": "Do you ship to Karachi?", "user": "u27", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5118, "output_tokens": 1631, "prompt": "Analyze last month's sales and plan a strategy 86", "user": "u5", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 7051, "output_tokens": 1469, "prompt": "Analyze last month's sales and plan a strategy 87", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 517, "output_tokens": 78, "prompt": "Do you ship to Karachi?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5134, "output_tokens": 971, "prompt": "Analyze last month's sales and plan a strategy 89", "user": "u20", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 324, "output_tokens": 266, "prompt": "Write a product description for item 90", "user": "u1", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 437, "output_tokens": 93, "prompt": "How long does delivery take?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 312, "output_tokens": 398, "prompt": "Write a product description for item 92", "user": "u6", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 403, "output_tokens": 139, "prompt": "Do you ship to Karachi?", "user": "u21", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 448, "output_tokens": 174, "prompt": "Do you ship to Karachi?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 218, "output_tokens": 214, "prompt": "Write a product description for item 95", "user": "u2", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 563, "output_tokens": 181, "prompt": "Do you ship to Karachi?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 865, "output_tokens": 260, "prompt": "Write a product description for item 97", "user": "u22", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6220, "output_tokens": 1837, "prompt": "Analyze last month's sales and plan a strategy 98", "user": "u10", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5807, "output_tokens": 1206, "prompt": "Analyze last month's sales and plan a strategy 99", "user": "u27", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4144, "output_tokens": 1628, "prompt": "Analyze last month's sales and plan a strategy 100", "user": "u12", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3116, "output_tokens": 944, "prompt": "Analyze last month's sales and plan a strategy 101", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 367, "output_tokens": 164, "prompt": "Write a product description for item 102", "user": "u3", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 718, "output_tokens": 321, "prompt": "Write a product description for item 103", "user": "u10", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3370, "output_tokens": 1740, "prompt": "Analyze last month's sales and plan a strategy 104", "user": "u6", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 301, "output_tokens": 127, "prompt": "How long does delivery take?", "user": "u12", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 7481, "output_tokens": 1462, "prompt": "Analyze last month's sales and plan a strategy 106", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 411, "output_tokens": 151, "prompt": "Is cash on delivery available?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 342, "output_tokens": 181, "prompt": "How long does delivery take?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 716, "output_tokens": 348, "prompt": "Write a product description for item 109", "user": "u1", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 373, "output_tokens": 162, "prompt": "What is your return policy?", "user": "u19", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 453, "output_tokens": 137, "prompt": "What is your return policy?", "user": "u21", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 636, "output_tokens": 159, "prompt": "Do you ship to Karachi?", "user": "u25", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 376, "output_tokens": 132, "prompt": "How long does delivery take?", "user": "u24", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 725, "output_tokens": 310, "prompt": "Write a product description for item 114", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4141, "output_tokens": 1872, "prompt": "Analyze last month's sales and plan a strategy 115", "user": "u25", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3131, "output_tokens": 1996, "prompt": "Analyze last month's sales and plan a strategy 116", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8679, "output_tokens": 1270, "prompt": "Analyze last month's sales and plan a strategy 117", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 626, "output_tokens": 152, "prompt": "Do you ship to Karachi?", "user": "u4", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 251, "output_tokens": 310, "prompt": "Write a product description for item 119", "user": "u1", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 7008, "output_tokens": 1340, "prompt": "Analyze last month's sales and plan a strategy 120", "user": "u1", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 715, "output_tokens": 379, "prompt": "Write a product description for item 121", "user": "u18", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 681, "output_tokens": 181, "prompt": "What is your return policy?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4923, "output_tokens": 1220, "prompt": "Analyze last month's sales and plan a strategy 123", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 7046, "output_tokens": 1583, "prompt": "Analyze last month's sales and plan a strategy 124", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3382, "output_tokens": 1206, "prompt": "Analyze last month's sales and plan a strategy 125", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 867, "output_tokens": 340, "prompt": "Write a product description for item 126", "user": "u23", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 306, "output_tokens": 183, "prompt": "Do you ship to Karachi?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3815, "output_tokens": 1245, "prompt": "Analyze last month's sales and plan a strategy 128", "user": "u22", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5339, "output_tokens": 1751, "prompt": "Analyze last month's sales and plan a strategy 129", "user": "u15", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 762, "output_tokens": 201, "prompt": "Write a product description for item 130", "user": "u10", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3143, "output_tokens": 1393, "prompt": "Analyze last month's sales and plan a strategy 131", "user": "u15", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 437, "output_tokens": 159, "prompt": "How long does delivery take?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3611, "output_tokens": 1990, "prompt": "Analyze last month's sales and plan a strategy 133", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 484, "output_tokens": 93, "prompt": "Is cash on delivery available?", "user": "u20", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3923, "output_tokens": 1547, "prompt": "Analyze last month's sales and plan a strategy 135", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6228, "output_tokens": 850, "prompt": "Analyze last month's sales and plan a strategy 136", "user": "u6", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 648, "output_tokens": 175, "prompt": "How long does delivery take?", "user": "u13", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 513, "output_tokens": 148, "prompt": "Do you ship to Karachi?", "user": "u13", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 300, "output_tokens": 143, "prompt": "Is cash on delivery available?", "user": "u25", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 361, "output_tokens": 110, "prompt": "How long does delivery take?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 429, "output_tokens": 155, "prompt": "Is cash on delivery available?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 7826, "output_tokens": 956, "prompt": "Analyze last month's sales and plan a strategy 142", "user": "u12", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3395, "output_tokens": 1374, "prompt": "Analyze last month's sales and plan a strategy 143", "user": "u4", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 625, "output_tokens": 98, "prompt": "Is cash on delivery available?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 523, "output_tokens": 198, "prompt": "Write a product description for item 145", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3237, "output_tokens": 1619, "prompt": "Analyze last month's sales and plan a strategy 146", "user": "u30", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4666, "output_tokens": 965, "prompt": "Analyze last month's sales and plan a strategy 147", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 829, "output_tokens": 342, "prompt": "Write a product description for item 148", "user": "u5", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 250, "output_tokens": 383, "prompt": "Write a product description for item 149", "user": "u30", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 624, "output_tokens": 237, "prompt": "Write a product description for item 150", "user": "u10", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 507, "output_tokens": 121, "prompt": "Is cash on delivery available?", "user": "u10", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3980, "output_tokens": 1142, "prompt": "Analyze last month's sales and plan a strategy 152", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 556, "output_tokens": 187, "prompt": "Do you ship to Karachi?", "user": "u18", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 688, "output_tokens": 175, "prompt": "Is cash on delivery available?", "user": "u14", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 424, "output_tokens": 83, "prompt": "Do you ship to Karachi?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 463, "output_tokens": 121, "prompt": "What is your return policy?", "user": "u12", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 310, "output_tokens": 165, "prompt": "Do you ship to Karachi?", "user": "u13", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6087, "output_tokens": 1353, "prompt": "Analyze last month's sales and plan a strategy 158", "user": "u11", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 788, "output_tokens": 397, "prompt": "Write a product description for item 159", "user": "u12", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 347, "output_tokens": 129, "prompt": "Do you ship to Karachi?", "user": "u29", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 630, "output_tokens": 174, "prompt": "How long does delivery take?", "user": "u14", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3178, "output_tokens": 1060, "prompt": "Analyze last month's sales and plan a strategy 162", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6877, "output_tokens": 1803, "prompt": "Analyze last month's sales and plan a strategy 163", "user": "u1", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 529, "output_tokens": 123, "prompt": "How long does delivery take?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 377, "output_tokens": 193, "prompt": "Do you ship to Karachi?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 343, "output_tokens": 70, "prompt": "How long does delivery take?", "user": "u1", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 238, "output_tokens": 315, "prompt": "Write a product description for item 167", "user": "u23", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 620, "output_tokens": 124, "prompt": "Do you ship to Karachi?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3918, "output_tokens": 1003, "prompt": "Analyze last month's sales and plan a strategy 169", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 498, "output_tokens": 126, "prompt": "Do you ship to Karachi?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 750, "output_tokens": 227, "prompt": "Write a product description for item 171", "user": "u15", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 630, "output_tokens": 122, "prompt": "Is cash on delivery available?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3239, "output_tokens": 1643, "prompt": "Analyze last month's sales and plan a strategy 173", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 398, "output_tokens": 277, "prompt": "Write a product description for item 174", "user": "u29", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 463, "output_tokens": 208, "prompt": "Write a product description for item 175", "user": "u22", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 704, "output_tokens": 158, "prompt": "Write a product description for item 176", "user": "u23", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 485, "output_tokens": 161, "prompt": "How long does delivery take?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 678, "output_tokens": 189, "prompt": "Is cash on delivery available?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 459, "output_tokens": 109, "prompt": "Do you ship to Karachi?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 502, "output_tokens": 177, "prompt": "Write a product description for item 180", "user": "u20", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 428, "output_tokens": 274, "prompt": "Write a product description for item 181", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 809, "output_tokens": 187, "prompt": "Write a product description for item 182", "user": "u30", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 810, "output_tokens": 186, "prompt": "Write a product description for item 183", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 394, "output_tokens": 160, "prompt": "What is your return policy?", "user": "u15", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3927, "output_tokens": 962, "prompt": "Analyze last month's sales and plan a strategy 185", "user": "u30", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 394, "output_tokens": 194, "prompt": "Do you ship to Karachi?", "user": "u24", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 587, "output_tokens": 364, "prompt": "Write a product description for item 187", "user": "u12", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 311, "output_tokens": 150, "prompt": "Write a product description for item 188", "user": "u3", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 515, "output_tokens": 91, "prompt": "Is cash on delivery available?", "user": "u18", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 565, "output_tokens": 346, "prompt": "Write a product description for item 190", "user": "u27", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 344, "output_tokens": 72, "prompt": "How long does delivery take?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 657, "output_tokens": 199, "prompt": "Write a product description for item 192", "user": "u11", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3248, "output_tokens": 1641, "prompt": "Analyze last month's sales and plan a strategy 193", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3333, "output_tokens": 1569, "prompt": "Analyze last month's sales and plan a strategy 194", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3507, "output_tokens": 1326, "prompt": "Analyze last month's sales and plan a strategy 195", "user": "u7", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5777, "output_tokens": 1543, "prompt": "Analyze last month's sales and plan a strategy 196", "user": "u9", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 434, "output_tokens": 141, "prompt": "What is your return policy?", "user": "u30", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 669, "output_tokens": 76, "prompt": "What is your return policy?", "user": "u1", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 676, "output_tokens": 394, "prompt": "Write a product description for item 199", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 640, "output_tokens": 358, "prompt": "Write a product description for item 200", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 393, "output_tokens": 62, "prompt": "How long does delivery take?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 354, "output_tokens": 305, "prompt": "Write a product description for item 202", "user": "u8", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 535, "output_tokens": 152, "prompt": "Is cash on delivery available?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 402, "output_tokens": 250, "prompt": "Write a product description for item 204", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 333, "output_tokens": 68, "prompt": "How long does delivery take?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 636, "output_tokens": 376, "prompt": "Write a product description for item 206", "user": "u4", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 286, "output_tokens": 203, "prompt": "Write a product description for item 207", "user": "u4", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6661, "output_tokens": 1154, "prompt": "Analyze last month's sales and plan a strategy 208", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 617, "output_tokens": 120, "prompt": "How long does delivery take?", "user": "u24", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3992, "output_tokens": 1401, "prompt": "Analyze last month's sales and plan a strategy 210", "user": "u10", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 490, "output_tokens": 125, "prompt": "Is cash on delivery available?", "user": "u24", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 426, "output_tokens": 107, "prompt": "How long does delivery take?", "user": "u8", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 596, "output_tokens": 108, "prompt": "Is cash on delivery available?", "user": "u11", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 425, "output_tokens": 189, "prompt": "Is cash on delivery available?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 634, "output_tokens": 178, "prompt": "What is your return policy?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 418, "output_tokens": 174, "prompt": "How long does delivery take?", "user": "u30", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4907, "output_tokens": 1044, "prompt": "Analyze last month's sales and plan a strategy 217", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 338, "output_tokens": 155, "prompt": "Do you ship to Karachi?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 466, "output_tokens": 348, "prompt": "Write a product description for item 219", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 852, "output_tokens": 302, "prompt": "Write a product description for item 220", "user": "u23", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 577, "output_tokens": 237, "prompt": "Write a product description for item 221", "user": "u5", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 319, "output_tokens": 112, "prompt": "Is cash on delivery available?", "user": "u27", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 509, "output_tokens": 155, "prompt": "Is cash on delivery available?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 232, "output_tokens": 353, "prompt": "Write a product description for item 224", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 303, "output_tokens": 353, "prompt": "Write a product description for item 225", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 746, "output_tokens": 173, "prompt": "Write a product description for item 226", "user": "u21", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 509, "output_tokens": 132, "prompt": "Is cash on delivery available?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 459, "output_tokens": 151, "prompt": "What is your return policy?", "user": "u14", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5980, "output_tokens": 1203, "prompt": "Analyze last month's sales and plan a strategy 229", "user": "u13", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 206, "output_tokens": 261, "prompt": "Write a product description for item 230", "user": "u29", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 346, "output_tokens": 163, "prompt": "What is your return policy?", "user": "u19", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 366, "output_tokens": 183, "prompt": "Write a product description for item 232", "user": "u1", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 628, "output_tokens": 161, "prompt": "Do you ship to Karachi?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 7132, "output_tokens": 1151, "prompt": "Analyze last month's sales and plan a strategy 234", "user": "u5", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 566, "output_tokens": 103, "prompt": "Do you ship to Karachi?", "user": "u30", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 551, "output_tokens": 110, "prompt": "How long does delivery take?", "user": "u10", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 547, "output_tokens": 140, "prompt": "What is your return policy?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3706, "output_tokens": 1128, "prompt": "Analyze last month's sales and plan a strategy 238", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 614, "output_tokens": 307, "prompt": "Write a product description for item 239", "user": "u28", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 393, "output_tokens": 115, "prompt": "How long does delivery take?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6142, "output_tokens": 1535, "prompt": "Analyze last month's sales and plan a strategy 241", "user": "u4", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 321, "output_tokens": 69, "prompt": "Do you ship to Karachi?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 813, "output_tokens": 266, "prompt": "Write a product description for item 243", "user": "u18", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 8316, "output_tokens": 1660, "prompt": "Analyze last month's sales and plan a strategy 244", "user": "u10", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 874, "output_tokens": 244, "prompt": "Write a product description for item 245", "user": "u15", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 203, "output_tokens": 308, "prompt": "Write a product description for item 246", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 833, "output_tokens": 349, "prompt": "Write a product description for item 247", "user": "u27", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 684, "output_tokens": 252, "prompt": "Write a product description for item 248", "user": "u4", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 520, "output_tokens": 153, "prompt": "Is cash on delivery available?", "user": "u3", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8382, "output_tokens": 883, "prompt": "Analyze last month's sales and plan a strategy 250", "user": "u2", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 521, "output_tokens": 349, "prompt": "Write a product description for item 251", "user": "u24", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 716, "output_tokens": 379, "prompt": "Write a product description for item 252", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 3211, "output_tokens": 935, "prompt": "Analyze last month's sales and plan a strategy 253", "user": "u20", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4586, "output_tokens": 1069, "prompt": "Analyze last month's sales and plan a strategy 254", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 4352, "output_tokens": 1252, "prompt": "Analyze last month's sales and plan a strategy 255", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5066, "output_tokens": 1125, "prompt": "Analyze last month's sales and plan a strategy 256", "user": "u11", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 667, "output_tokens": 186, "prompt": "Write a product description for item 257", "user": "u9", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4706, "output_tokens": 1338, "prompt": "Analyze last month's sales and plan a strategy 258", "user": "u20", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 237, "output_tokens": 200, "prompt": "Write a product description for item 259", "user": "u6", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 5278, "output_tokens": 1471, "prompt": "Analyze last month's sales and plan a strategy 260", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5165, "output_tokens": 1035, "prompt": "Analyze last month's sales and plan a strategy 261", "user": "u25", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5947, "output_tokens": 1727, "prompt": "Analyze last month's sales and plan a strategy 262", "user": "u18", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3856, "output_tokens": 1316, "prompt": "Analyze last month's sales and plan a strategy 263", "user": "u18", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 580, "output_tokens": 217, "prompt": "Write a product description for item 264", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 5951, "output_tokens": 1477, "prompt": "Analyze last month's sales and plan a strategy 265", "user": "u25", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 390, "output_tokens": 72, "prompt": "Do you ship to Karachi?", "user": "u10", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 854, "output_tokens": 397, "prompt": "Write a product description for item 267", "user": "u28", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 5561, "output_tokens": 803, "prompt": "Analyze last month's sales and plan a strategy 268", "user": "u24", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 448, "output_tokens": 170, "prompt": "Do you ship to Karachi?", "user": "u14", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4081, "output_tokens": 1800, "prompt": "Analyze last month's sales and plan a strategy 270", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 255, "output_tokens": 150, "prompt": "Write a product description for item 271", "user": "u19", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 565, "output_tokens": 286, "prompt": "Write a product description for item 272", "user": "u8", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 336, "output_tokens": 202, "prompt": "Write a product description for item 273", "user": "u12", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 337, "output_tokens": 153, "prompt": "Write a product description for item 274", "user": "u30", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6693, "output_tokens": 996, "prompt": "Analyze last month's sales and plan a strategy 275", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 5209, "output_tokens": 1623, "prompt": "Analyze last month's sales and plan a strategy 276", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 328, "output_tokens": 149, "prompt": "What is your return policy?", "user": "u20", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 730, "output_tokens": 337, "prompt": "Write a product description for item 278", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 322, "output_tokens": 75, "prompt": "What is your return policy?", "user": "u18", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 421, "output_tokens": 100, "prompt": "Do you ship to Karachi?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 827, "output_tokens": 291, "prompt": "Write a product description for item 281", "user": "u22", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 404, "output_tokens": 282, "prompt": "Write a product description for item 282", "user": "u20", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6401, "output_tokens": 1157, "prompt": "Analyze last month's sales and plan a strategy 283", "user": "u17", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 620, "output_tokens": 72, "prompt": "Is cash on delivery available?", "user": "u29", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 751, "output_tokens": 151, "prompt": "Write a product description for item 285", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6811, "output_tokens": 964, "prompt": "Analyze last month's sales and plan a strategy 286", "user": "u24", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 307, "output_tokens": 216, "prompt": "Write a product description for item 287", "user": "u8", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 469, "output_tokens": 332, "prompt": "Write a product description for item 288", "user": "u2", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 651, "output_tokens": 193, "prompt": "How long does delivery take?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 343, "output_tokens": 189, "prompt": "Do you ship to Karachi?", "user": "u1", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 680, "output_tokens": 111, "prompt": "Do you ship to Karachi?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 598, "output_tokens": 234, "prompt": "Write a product description for item 292", "user": "u20", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 541, "output_tokens": 195, "prompt": "How long does delivery take?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 523, "output_tokens": 119, "prompt": "What is your return policy?", "user": "u19", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6207, "output_tokens": 1998, "prompt": "Analyze last month's sales and plan a strategy 295", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 233, "output_tokens": 156, "prompt": "Write a product description for item 296", "user": "u4", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 476, "output_tokens": 96, "prompt": "Do you ship to Karachi?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 370, "output_tokens": 70, "prompt": "What is your return policy?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 333, "output_tokens": 153, "prompt": "What is your return policy?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8440, "output_tokens": 935, "prompt": "Analyze last month's sales and plan a strategy 300", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6144, "output_tokens": 1019, "prompt": "Analyze last month's sales and plan a strategy 301", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 317, "output_tokens": 68, "prompt": "What is your return policy?", "user": "u28", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3716, "output_tokens": 1388, "prompt": "Analyze last month's sales and plan a strategy 303", "user": "u16", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 687, "output_tokens": 112, "prompt": "What is your return policy?", "user": "u10", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 433, "output_tokens": 65, "prompt": "How long does delivery take?", "user": "u12", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 324, "output_tokens": 154, "prompt": "Is cash on delivery available?", "user": "u30", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 447, "output_tokens": 67, "prompt": "How long does delivery take?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 300, "output_tokens": 238, "prompt": "Write a product description for item 308", "user": "u16", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4774, "output_tokens": 986, "prompt": "Analyze last month's sales and plan a strategy 309", "user": "u19", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 201, "output_tokens": 284, "prompt": "Write a product description for item 310", "user": "u7", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 302, "output_tokens": 149, "prompt": "What is your return policy?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 553, "output_tokens": 148, "prompt": "Do you ship to Karachi?", "user": "u27", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4301, "output_tokens": 1381, "prompt": "Analyze last month's sales and plan a strategy 313", "user": "u27", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 555, "output_tokens": 102, "prompt": "Do you ship to Karachi?", "user": "u4", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 7016, "output_tokens": 1949, "prompt": "Analyze last month's sales and plan a strategy 315", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 482, "output_tokens": 84, "prompt": "Is cash on delivery available?", "user": "u13", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3705, "output_tokens": 1664, "prompt": "Analyze last month's sales and plan a strategy 317", "user": "u29", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 510, "output_tokens": 217, "prompt": "Write a product description for item 318", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6107, "output_tokens": 1278, "prompt": "Analyze last month's sales and plan a strategy 319", "user": "u15", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 478, "output_tokens": 143, "prompt": "What is your return policy?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 638, "output_tokens": 142, "prompt": "How long does delivery take?", "user": "u6", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5107, "output_tokens": 1986, "prompt": "Analyze last month's sales and plan a strategy 322", "user": "u8", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 629, "output_tokens": 120, "prompt": "How long does delivery take?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 686, "output_tokens": 99, "prompt": "Is cash on delivery available?", "user": "u24", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 670, "output_tokens": 143, "prompt": "Do you ship to Karachi?", "user": "u20", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 535, "output_tokens": 394, "prompt": "Write a product description for item 326", "user": "u7", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 384, "output_tokens": 86, "prompt": "What is your return policy?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5474, "output_tokens": 1409, "prompt": "Analyze last month's sales and plan a strategy 328", "user": "u14", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 626, "output_tokens": 87, "prompt": "What is your return policy?", "user": "u9", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 537, "output_tokens": 68, "prompt": "How long does delivery take?", "user": "u1", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8680, "output_tokens": 1255, "prompt": "Analyze last month's sales and plan a strategy 331", "user": "u17", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 222, "output_tokens": 186, "prompt": "Write a product description for item 332", "user": "u9", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 448, "output_tokens": 382, "prompt": "Write a product description for item 333", "user": "u28", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 8301, "output_tokens": 1662, "prompt": "Analyze last month's sales and plan a strategy 334", "user": "u28", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 647, "output_tokens": 106, "prompt": "Do you ship to Karachi?", "user": "u21", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 460, "output_tokens": 126, "prompt": "How long does delivery take?", "user": "u21", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4985, "output_tokens": 1619, "prompt": "Analyze last month's sales and plan a strategy 337", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 633, "output_tokens": 273, "prompt": "Write a product description for item 338", "user": "u15", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 565, "output_tokens": 106, "prompt": "How long does delivery take?", "user": "u29", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6184, "output_tokens": 1803, "prompt": "Analyze last month's sales and plan a strategy 340", "user": "u30", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 756, "output_tokens": 205, "prompt": "Write a product description for item 341", "user": "u6", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4636, "output_tokens": 1863, "prompt": "Analyze last month's sales and plan a strategy 342", "user": "u12", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 577, "output_tokens": 112, "prompt": "How long does delivery take?", "user": "u23", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 578, "output_tokens": 283, "prompt": "Write a product description for item 344", "user": "u11", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 4721, "output_tokens": 1176, "prompt": "Analyze last month's sales and plan a strategy 345", "user": "u13", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8972, "output_tokens": 1528, "prompt": "Analyze last month's sales and plan a strategy 346", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 495, "output_tokens": 162, "prompt": "Is cash on delivery available?", "user": "u2", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 515, "output_tokens": 150, "prompt": "How long does delivery take?", "user": "u19", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 455, "output_tokens": 162, "prompt": "Do you ship to Karachi?", "user": "u17", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6210, "output_tokens": 1746, "prompt": "Analyze last month's sales and plan a strategy 350", "user": "u7", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 624, "output_tokens": 109, "prompt": "What is your return policy?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 4198, "output_tokens": 1523, "prompt": "Analyze last month's sales and plan a strategy 352", "user": "u22", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6385, "output_tokens": 1758, "prompt": "Analyze last month's sales and plan a strategy 353", "user": "u10", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6845, "output_tokens": 1526, "prompt": "Analyze last month's sales and plan a strategy 354", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 585, "output_tokens": 325, "prompt": "Write a product description for item 355", "user": "u9", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6945, "output_tokens": 805, "prompt": "Analyze last month's sales and plan a strategy 356", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 450, "output_tokens": 317, "prompt": "Write a product description for item 357", "user": "u10", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 519, "output_tokens": 81, "prompt": "How long does delivery take?", "user": "u22", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 510, "output_tokens": 368, "prompt": "Write a product description for item 359", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 371, "output_tokens": 195, "prompt": "Is cash on delivery available?", "user": "u27", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 636, "output_tokens": 62, "prompt": "What is your return policy?", "user": "u7", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 5048, "output_tokens": 1007, "prompt": "Analyze last month's sales and plan a strategy 362", "user": "u19", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 395, "output_tokens": 175, "prompt": "Do you ship to Karachi?", "user": "u12", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 612, "output_tokens": 352, "prompt": "Write a product description for item 364", "user": "u18", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 642, "output_tokens": 200, "prompt": "What is your return policy?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 706, "output_tokens": 327, "prompt": "Write a product description for item 366", "user": "u7", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6592, "output_tokens": 1039, "prompt": "Analyze last month's sales and plan a strategy 367", "user": "u18", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 419, "output_tokens": 95, "prompt": "How long does delivery take?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 678, "output_tokens": 381, "prompt": "Write a product description for item 369", "user": "u5", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 368, "output_tokens": 288, "prompt": "Write a product description for item 370", "user": "u20", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 528, "output_tokens": 269, "prompt": "Write a product description for item 371", "user": "u23", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6815, "output_tokens": 1567, "prompt": "Analyze last month's sales and plan a strategy 372", "user": "u14", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3617, "output_tokens": 1169, "prompt": "Analyze last month's sales and plan a strategy 373", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3168, "output_tokens": 893, "prompt": "Analyze last month's sales and plan a strategy 374", "user": "u22", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3769, "output_tokens": 1845, "prompt": "Analyze last month's sales and plan a strategy 375", "user": "u16", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 3277, "output_tokens": 1236, "prompt": "Analyze last month's sales and plan a strategy 376", "user": "u23", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 296, "output_tokens": 370, "prompt": "Write a product description for item 377", "user": "u22", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 738, "output_tokens": 291, "prompt": "Write a product description for item 378", "user": "u25", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 550, "output_tokens": 258, "prompt": "Write a product description for item 379", "user": "u9", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 5399, "output_tokens": 1527, "prompt": "Analyze last month's sales and plan a strategy 380", "user": "u27", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 478, "output_tokens": 373, "prompt": "Write a product description for item 381", "user": "u17", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 635, "output_tokens": 186, "prompt": "Do you ship to Karachi?", "user": "u26", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 462, "output_tokens": 136, "prompt": "Do you ship to Karachi?", "user": "u5", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3328, "output_tokens": 1616, "prompt": "Analyze last month's sales and plan a strategy 384", "user": "u24", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 787, "output_tokens": 162, "prompt": "Write a product description for item 385", "user": "u13", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 323, "output_tokens": 108, "prompt": "What is your return policy?", "user": "u27", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 8390, "output_tokens": 923, "prompt": "Analyze last month's sales and plan a strategy 387", "user": "u26", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6080, "output_tokens": 1101, "prompt": "Analyze last month's sales and plan a strategy 388", "user": "u21", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 8578, "output_tokens": 969, "prompt": "Analyze last month's sales and plan a strategy 389", "user": "u7", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 620, "output_tokens": 104, "prompt": "How long does delivery take?", "user": "u4", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 6453, "output_tokens": 1006, "prompt": "Analyze last month's sales and plan a strategy 391", "user": "u30", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 342, "output_tokens": 351, "prompt": "Write a product description for item 392", "user": "u10", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 509, "output_tokens": 197, "prompt": "Write a product description for item 393", "user": "u14", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 520, "output_tokens": 73, "prompt": "What is your return policy?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 321, "output_tokens": 348, "prompt": "Write a product description for item 395", "user": "u26", "feature": "product-copy"}
+{"model": "strong-model-name", "input_tokens": 6314, "output_tokens": 1714, "prompt": "Analyze last month's sales and plan a strategy 396", "user": "u3", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 604, "output_tokens": 99, "prompt": "How long does delivery take?", "user": "u16", "feature": "support-bot"}
+{"model": "strong-model-name", "input_tokens": 3679, "output_tokens": 1767, "prompt": "Analyze last month's sales and plan a strategy 398", "user": "u7", "feature": "analytics"}
+{"model": "strong-model-name", "input_tokens": 6497, "output_tokens": 809, "prompt": "Analyze last month's sales and plan a strategy 399", "user": "u1", "feature": "analytics"}

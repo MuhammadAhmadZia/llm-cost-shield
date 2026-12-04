@@ -1,0 +1,54 @@
+{
+  "name": "llm-cost-shield",
+  "version": "0.1.0",
+  "description": "Stop surprise AI bills. Per-user and daily budgets, response caching and cheap-model routing for OpenAI, Anthropic, Gemini or any LLM API, plus a CLI that reads your usage logs and shows where the money leaks. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "llm-cost-shield": "bin/llm-cost-shield.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "llm",
+    "cost",
+    "budget",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "token",
+    "rate-limit",
+    "cache",
+    "model-routing",
+    "finops",
+    "ai-cost",
+    "green-ai"
+  ],
+  "author": "Ahmad Zia (https://www.ahmadzia.com)",
+  "license": "MIT",
+  "homepage": "https://www.ahmadzia.com/tools/llm-cost-shield",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadAhmadZia/llm-cost-shield.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/MuhammadAhmadZia/llm-cost-shield/issues"
+  }
+}

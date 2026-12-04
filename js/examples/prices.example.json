@@ -1,0 +1,15 @@
+{
+  "_note": "USD per 1 million tokens. These are PLACEHOLDERS, not real prices. Copy current numbers from each provider's pricing page before using.",
+  "strong-model-name": { "input": 3.0, "output": 15.0, "cachedInput": 0.3 },
+  "cheap-model-name": { "input": 0.25, "output": 1.25, "cachedInput": 0.025 },
+  "_note_advanced": "Optional fields: cacheWrite and cacheWrite1h (Anthropic 5-minute and 1-hour cache writes), longContext (a higher rate for the whole call when input passes 'above' tokens), tiers (batch/flex as a multiplier, priority as its own rates), and a list of dated entries when a price changes on a known day.",
+  "example-model-with-everything": {
+    "input": 2.0, "output": 12.0, "cachedInput": 0.2, "cacheWrite": 2.5, "cacheWrite1h": 4.0,
+    "longContext": { "above": 200000, "input": 4.0, "output": 18.0, "cachedInput": 0.4 },
+    "tiers": { "batch": 0.5, "flex": 0.5, "priority": { "input": 3.6, "output": 21.6, "cachedInput": 0.36 } }
+  },
+  "example-model-with-a-price-change": [
+    { "until": "2026-12-31", "input": 0.75, "output": 3.75 },
+    { "from": "2027-01-01", "input": 1.5, "output": 7.5 }
+  ]
+}

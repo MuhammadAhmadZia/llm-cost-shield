@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-cost-shield"
+version = "0.1.0"
+description = "Stop surprise AI bills: per-user and daily budgets reserved before each call, loop guard, rate limits, a per-user response cache and cheap-model routing for OpenAI, Anthropic, Gemini, Bedrock, OpenRouter or any LLM API, with exact cost accounting (thinking tokens, cache writes, long-context and batch prices) and a usage-log analyzer. No dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Muhammad Ahmad Zia", email = "muhammad.zia@cs.uol.edu.pk" }]
+keywords = ["llm", "openai", "anthropic", "gemini", "bedrock", "openrouter", "cost", "budget", "rate-limit", "cache", "finops", "ai-cost", "tokens", "green-ai"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+llm-cost-shield = "llm_cost_shield.cli:main"
+
+[project.urls]
+Homepage = "https://www.ahmadzia.com/tools/llm-cost-shield"
+Source = "https://github.com/MuhammadAhmadZia/llm-cost-shield"
+Issues = "https://github.com/MuhammadAhmadZia/llm-cost-shield/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llm_cost_shield"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,20 @@
+# Attaches a ZIP of the agent skill to a GitHub release, for the Claude and ChatGPT apps.
+name: Release skill
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd skills && zip -qr ../llm-cost-review.zip llm-cost-review
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.release.tag_name }}"
+          if [ -z "$TAG" ]; then TAG=skill-latest; gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Agent skill: llm-cost-review" --notes "Upload llm-cost-review.zip in the Claude or ChatGPT app under Skills, or install with: npx skills add MuhammadAhmadZia/llm-cost-shield"; fi
+          gh release upload "$TAG" llm-cost-review.zip --clobber

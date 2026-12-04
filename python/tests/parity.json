@@ -1,0 +1,2169 @@
+{
+ "prices": {
+  "m": {
+   "input": 3,
+   "output": 15,
+   "cachedInput": 0.3,
+   "cacheWrite": 3.75,
+   "cacheWrite1h": 6
+  },
+  "pro": {
+   "input": 2,
+   "output": 12,
+   "cachedInput": 0.2,
+   "longContext": {
+    "above": 200000,
+    "input": 4,
+    "output": 18
+   },
+   "tiers": {
+    "batch": 0.5,
+    "flex": 0.5,
+    "priority": {
+     "input": 3.6,
+     "output": 21.6
+    }
+   }
+  },
+  "g": [
+   {
+    "until": "2026-12-31",
+    "input": 0.75,
+    "output": 3.75
+   },
+   {
+    "from": "2027-01-01",
+    "input": 1.5,
+    "output": 7.5
+   }
+  ]
+ },
+ "cases": [
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000942
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.0002625
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000942
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000525
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000728
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.0002625
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000728
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 50,
+     "prompt_tokens_details": {
+      "cached_tokens": 40
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 20
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 40,
+    "output": 50,
+    "reasoning": 20
+   },
+   "cost": 0.000525
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.00693
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.0018
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.00693
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.0036
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.00261
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.0018
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.00261
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 900,
+     "output_tokens": 300,
+     "input_tokens_details": {
+      "cached_tokens": 100
+     },
+     "output_tokens_details": {
+      "reasoning_tokens": 120
+     }
+    },
+    "service_tier": "flex"
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 900,
+    "uncachedInput": 800,
+    "cachedInput": 100,
+    "output": 300,
+    "reasoning": 120,
+    "tier": "flex"
+   },
+   "cost": 0.0036
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.015384
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.00495825
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.015384
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.0099165
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.010988
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.00495825
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.010988
+  },
+  {
+   "shape": {
+    "usage": {
+     "input_tokens": 2048,
+     "cache_read_input_tokens": 1800,
+     "cache_creation_input_tokens": 248,
+     "output_tokens": 503,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 148,
+      "ephemeral_1h_input_tokens": 100
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 148,
+    "cacheWrite1h": 100,
+    "input": 4096,
+    "uncachedInput": 2048,
+    "cachedInput": 1800,
+    "output": 503,
+    "reasoning": 0
+   },
+   "cost": 0.0099165
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.01752
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.00465
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.01752
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.0093
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.01368
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.00465
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.01368
+  },
+  {
+   "shape": {
+    "usageMetadata": {
+     "promptTokenCount": 1000,
+     "cachedContentTokenCount": 400,
+     "toolUsePromptTokenCount": 200,
+     "candidatesTokenCount": 100,
+     "thoughtsTokenCount": 900
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 1200,
+    "uncachedInput": 800,
+    "cachedInput": 400,
+    "output": 1000,
+    "reasoning": 900
+   },
+   "cost": 0.0093
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.000135
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.00003375
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.000135
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.0000675
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.000104
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.00003375
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.000104
+  },
+  {
+   "shape": {
+    "usage_metadata": {
+     "prompt_token_count": 10,
+     "candidates_token_count": 2,
+     "thoughts_token_count": 5
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 10,
+    "uncachedInput": 10,
+    "cachedInput": 0,
+    "output": 7,
+    "reasoning": 5
+   },
+   "cost": 0.0000675
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.02895
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.00975
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.02895
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.0195
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.0208
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.00975
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.0208
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 3000,
+     "outputTokens": 1000,
+     "cacheReadInputTokens": 4000,
+     "cacheWriteInputTokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 1000,
+    "cacheWrite1h": 0,
+    "input": 8000,
+    "uncachedInput": 3000,
+    "cachedInput": 4000,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.0195
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00216
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.000675
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00216
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00135
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.0016
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.000675
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.0016
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "inputTokenDetails": {
+      "noCacheTokens": 300,
+      "cacheReadTokens": 200,
+      "cacheWriteTokens": 0
+     },
+     "outputTokens": 80,
+     "outputTokenDetails": {
+      "reasoningTokens": 50
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00135
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00216
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.000675
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00216
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00135
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.0016
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.000675
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.0016
+  },
+  {
+   "shape": {
+    "usage": {
+     "inputTokens": 500,
+     "outputTokens": 80,
+     "cachedInputTokens": 200,
+     "reasoningTokens": 50
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 500,
+    "uncachedInput": 300,
+    "cachedInput": 200,
+    "output": 80,
+    "reasoning": 50
+   },
+   "cost": 0.00135
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 100,
+     "completion_tokens": 20,
+     "cost": 0.0042,
+     "prompt_tokens_details": {
+      "cached_tokens": 10,
+      "cache_write_tokens": 30
+     }
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 30,
+    "cacheWrite1h": 0,
+    "input": 100,
+    "uncachedInput": 60,
+    "cachedInput": 10,
+    "output": 20,
+    "reasoning": 0,
+    "reportedCost": 0.0042
+   },
+   "cost": 0.0042
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.915
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.22875
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.915
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.4575
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 1.218
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.22875
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 1.218
+  },
+  {
+   "shape": {
+    "usage": {
+     "prompt_tokens": 300000,
+     "completion_tokens": 1000
+    }
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 300000,
+    "uncachedInput": 300000,
+    "cachedInput": 0,
+    "output": 1000,
+    "reasoning": 0
+   },
+   "cost": 0.4575
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "m",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000756
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.0002025
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "m",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000756
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000405
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "pro",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000564
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "g",
+   "date": "2026-12-04",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.0002025
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "pro",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000564
+  },
+  {
+   "shape": {
+    "model": "x",
+    "input_tokens": "120",
+    "output_tokens": "30",
+    "cached_tokens": "20"
+   },
+   "model": "g",
+   "date": "2027-02-01",
+   "usage": {
+    "cacheWrite": 0,
+    "cacheWrite1h": 0,
+    "input": 120,
+    "uncachedInput": 100,
+    "cachedInput": 20,
+    "output": 30,
+    "reasoning": 0
+   },
+   "cost": 0.000405
+  }
+ ],
+ "analysis": {
+  "totalUSD": 6.1608510000000045,
+  "outputShare": 0.581673700597531,
+  "duplicates": 139,
+  "dupUSD": 0.47149199999999997,
+  "routing": {
+   "cheapModel": "cheap-model-name",
+   "candidates": 215,
+   "currentUSD": 0.8365379999999994,
+   "cheapUSD": 0.06971150000000002,
+   "savingsUSD": 0.7668264999999994
+  },
+  "byFeature": [
+   [
+    "analytics",
+    134,
+    4.975035000000001
+   ],
+   [
+    "product-copy",
+    123,
+    0.7029450000000003
+   ],
+   [
+    "support-bot",
+    143,
+    0.4828710000000001
+   ]
+  ]
+ }
+}
